@@ -61,3 +61,9 @@ Mai târziu, pe 23-oct, sesiunea a trecut pe un al treilea cont Claude, care nu 
 
 Răspunsul către vânzător e pregătit ca răspuns la emailul lui din 20-oct, dar **netrimis**: extensia Chrome nu era conectată (cere ca claude.ai din Chrome să fie pe același cont Claude ca sesiunea), deci n-a existat acces la căsuța de mail. Arhitecții: lista, contactele și prețurile din 23-oct (`arhitecti/REPORT.md`, REPORT.md §1.10) rămân valabile; căutarea locală de atunci acoperea ~15 km, cu nume verificate și eliminate, deci nicio cercetare nouă.
 
+
+## Follow-up 2026-12-27 (ultimele emailuri ale vânzătorului)
+
+> ok. vezi ultimele mailuri de la vanzator - cu tot ce a trimis
+
+Gmail citit prin API: singurul email e cel din 20-oct (3 atașamente, deja în `vendeur/`); niciun răspuns trimis pe email. Planșele recitite → corecturi în REPORT.md §1.11 (ferestre UD7, coamă, parter, arbore). Pagina dosarului de vizită nu a fost modificată.

@@ -1,6 +1,6 @@
 # Terrain à bâtir, 10 allée des Cottages — Domaine de Grandchamp, Le Pecq (78230)
 
-**Data:** 2026-10-16, actualizat 2026-10-20 (dosarul PA, §1.9) și 2026-10-23 (arhitecți și costul unui studiu, §1.10) · **Sesiune:** `72AE4B80-2B3F-4CB8-98C6-E80C061A633A` · **Anunț:** leboncoin 3236263254, vânzător particular (contact în WhatsApp-ul Anei), **citit în Chrome pe 16-oct** — singura poză e planul de masă ([`data/annonce/`](data/annonce/)) · **Hub Le Pecq:** [`skills/immo/le-pecq-land`](https://github.com/vladzloteanu/personal_skills_and_tools/blob/main/skills/immo/le-pecq-land/SKILL.md)
+**Data:** 2026-10-16, actualizat 2026-10-20 (dosarul PA, §1.9) 2026-10-23 (arhitecți și costul unui studiu, §1.10) și **2026-12-27 (planșele recitite, corecturi în §1.11)** · **Sesiune:** `72AE4B80-2B3F-4CB8-98C6-E80C061A633A` · **Anunț:** leboncoin 3236263254, vânzător particular (contact în WhatsApp-ul Anei), **citit în Chrome pe 16-oct** — singura poză e planul de masă ([`data/annonce/`](data/annonce/)) · **Hub Le Pecq:** [`skills/immo/le-pecq-land`](https://github.com/vladzloteanu/personal_skills_and_tools/blob/main/skills/immo/le-pecq-land/SKILL.md)
 
 Întrebare: *ce întrebăm vânzătorul despre lotul de ~400 m², „zone UDb, 180 m² utiles sur 3 niveaux (RDC semi-enterré + rez-de-jardin + combles mansardées), 2 stationnements, libre de constructeur, architecture et emplacement définis avec l'ABF et l'urbanisme”?*
 
@@ -187,6 +187,17 @@ G1 și bornajul sunt ale vânzătorului. Total ca să vezi ce se poate construi 
 **De ce studiul plătit așteaptă divizarea.** Sitadel (ediția 29-09-2026) arată în domeniu 7 permis d'aménager autorizate din 2019 (4 în 2024–2026, ultimul la 10 allée de la Grotte pe 06-08-2026) și **niciunul pentru 10 allée des Cottages**; registrul poate întârzia câteva luni și nu listează refuzurile. Cât timp divizarea e PA, **art. L.442-4 C. urb.** („aucune promesse de vente… ne peut être consentie et aucun acompte ne peut être accepté avant la délivrance du permis d'aménager”, citit pe Légifrance pe 23-10-2026) exclude orice promesse și orice indemnitate de imobilizare: un studiu plătit acum îl informează și pe vânzător, fără să vă protejeze. Sub DP (regimul din 1-sep-2026) o promesse cu condiție suspensivă pare posibilă; de confirmat la notar sau la ADIL 78. Ordinea: acum 0 € + 180 €; studiul, după ce divizarea are o cale cunoscută; misiunea de permis, în promesse.
 
 **Cahier des charges.** Un caiet de sarcini de lotizare obligă contractual coloții oricât de vechi ar fi (Cass. civ. 3, 21-01-2016, n° 15-10.566: demolare confirmată pentru o extindere care încălca unul din 1926). Cel al domeniului nu e anexat la PLU și nu e online → din titlul vânzătorului (cumpărarea din 2021), de la ASA sau de la Arhivele Yvelines; se dă arhitectului odată cu DWG-ul.
+
+### 1.11 Recitirea planșelor PA (27-dec-2026): patru corecturi
+
+Căsuța de mail verificată pe 27-dec: **un singur email de la vânzător (20-oct), nimic mai nou, niciun răspuns trimis de noi pe email**. Planșele recitite la 300 dpi, cu textul UD7 alături. Unde contrazic §1.7–§1.9, e valabil ce scrie aici.
+
+1. **Ferestrele (UD7) stau mai bine decât scria.** Distanța se ia **perpendicular pe fațadă**, iar ARCHIDUO a cotat explicit zonele de 8,00 m (mov punctat, PA4 și PA9): **~3 m din fațada de vest (2,99 m)** și fațada de nord de la decroșul de 0,5 m încolo (**~8,4 m din 10,9**, măsurat pe plan), plus toată fațada de est. Sudul rămâne la 4 m. Rezervă: textul cere distanța „en tout point”; dacă urbanismul judecă fațada întreagă, nu porțiunea cu fereastra, vestul cade. Nu sunt „baies” nici deschiderile camerelor sub 9 m² (textul citează bucătărie, baie, WC).
+2. **Coama contează și la UD7.** Secțiunea AA arată pinioanele pe est și vest; la pinion înălțimea se ia la coamă. Cu 78,40 fațada de vest are ~9,3–9,9 m, deci 8 m nu ajung; cu 76,40 (planul din anunț) are ~7,3–7,9 m și 8 m ajung. Explicație posibilă pentru cei 2 m tăiați, pe lângă UD10 (inferență).
+3. **Parterul e puțin îngropat în planșe.** RDC 68,50 față de teren 69,0–69,3 la sud și vest, 68,5 la nord: **0,5–0,8 m**, nu 50–75 % cum a scris vânzătorul pe WhatsApp, și cu ~2 m peste alee, nu la nivelul ei. Sunt două proiecte diferite. În varianta desenată RDC-ul pare locuibil (~145–155 m² habitabili în total, §1.2); cei 110–125 m² „siguri” din §1.8 sunt pentru varianta de pe WhatsApp. De întrebat care a fost discutată cu ABF.
+4. **Arborele din decupaj** e la ~1,5 m de pereți (nu 0,75 m); aleea de intrare trece chiar pe lângă trunchi. Fotografiile PA1 arată pe front arbori mari, și foioase, nu doar „conifere” cum spune notice-ul: umbră pe est, fațada principală, și rădăcini în argilă.
+
+**Depunerea PA-ului rămâne inferență**: „pièce complémentaire” o sugerează puternic, dar nicio piesă nu are număr de dosar, ștampilă sau recepisă, iar emailul nu spune nimic despre stadiu, ABF sau preț.
 
 ## 2. Ce întrebăm (cui, de ce)
 
