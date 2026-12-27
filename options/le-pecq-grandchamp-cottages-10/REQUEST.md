@@ -67,3 +67,5 @@ Răspunsul către vânzător e pregătit ca răspuns la emailul lui din 20-oct, 
 > ok. vezi ultimele mailuri de la vanzator - cu tot ce a trimis
 
 Gmail citit prin API: singurul email e cel din 20-oct (3 atașamente, deja în `vendeur/`); niciun răspuns trimis pe email. Planșele recitite → corecturi în REPORT.md §1.11 (ferestre UD7, coamă, parter, arbore). Pagina dosarului de vizită nu a fost modificată.
+
+Tot pe 27-dec: „pot să vorbesc cu 2 arhitecți … cât ar costa?” → DSA și Tripode; estimat 500–900 € TTC pentru două vizite cu aviz (doar cei 180 € ai DSA sunt preț publicat). „fă un draft pentru fiecare din ei - cu documentele” → două ciorne în Gmail-ul personal, **netrimise**, fiecare cu cele 3 piese PA + planul din anunț; create prin `bin/mail-draft`.
