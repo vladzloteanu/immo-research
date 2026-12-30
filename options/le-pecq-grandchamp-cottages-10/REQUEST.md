@@ -71,3 +71,8 @@ Gmail citit prin API: singurul email e cel din 20-oct (3 atașamente, deja în `
 Tot pe 27-dec: „pot să vorbesc cu 2 arhitecți … cât ar costa?” → DSA și Tripode; estimat 500–900 € TTC pentru două vizite cu aviz (doar cei 180 € ai DSA sunt preț publicat). „fă un draft pentru fiecare din ei - cu documentele” → două ciorne în Gmail-ul personal, **netrimise**, fiecare cu cele 3 piese PA + planul din anunț; create prin `bin/mail-draft`.
 
 „fa un draft întâi pt vânzător - să-l întrebi despre permis d'aménager”, „și ce alte întrebări mai ai” → a treia ciornă, **netrimisă**, ca răspuns în firul din 20-oct: 17 întrebări, la cererea lui Vlad („pune-i toate întrebările - gen ăla pt procentajul de enterrement”): permisul din 2025 și avizul ABF; îngroparea, suprafețele, coama, ferestrele; parcarea, 75 % verde, arborii; bornaj, G1, ape pluviale, DWG; regulile domeniului, servituți, preț și condiții suspensive + acordul de a da planșele arhitecților. Ordinea: întâi vânzătorul, apoi arhitecții.
+
+## Follow-up 2026-12-30 (răspunsul vânzătorului + 5 fișiere)
+
+Analiză în REPORT.md §1.12.
+

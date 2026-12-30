@@ -1,6 +1,6 @@
 # Terrain à bâtir, 10 allée des Cottages — Domaine de Grandchamp, Le Pecq (78230)
 
-**Data:** 2026-10-16, actualizat 2026-10-20 (dosarul PA, §1.9) 2026-10-23 (arhitecți și costul unui studiu, §1.10) și **2026-12-27 (planșele recitite, corecturi în §1.11)** · **Sesiune:** `72AE4B80-2B3F-4CB8-98C6-E80C061A633A` · **Anunț:** leboncoin 3236263254, vânzător particular (contact în WhatsApp-ul Anei), **citit în Chrome pe 16-oct** — singura poză e planul de masă ([`data/annonce/`](data/annonce/)) · **Hub Le Pecq:** [`skills/immo/le-pecq-land`](https://github.com/vladzloteanu/personal_skills_and_tools/blob/main/skills/immo/le-pecq-land/SKILL.md)
+**Data:** 2026-10-16, actualizat 2026-10-20 (dosarul PA, §1.9) 2026-10-23 (arhitecți și costul unui studiu, §1.10) și **2026-12-27 (planșele recitite, corecturi în §1.11)**, 2026-12-30 (§1.12) · **Sesiune:** `72AE4B80-2B3F-4CB8-98C6-E80C061A633A` · **Anunț:** leboncoin 3236263254, vânzător particular (contact în WhatsApp-ul Anei), **citit în Chrome pe 16-oct** — singura poză e planul de masă ([`data/annonce/`](data/annonce/)) · **Hub Le Pecq:** [`skills/immo/le-pecq-land`](https://github.com/vladzloteanu/personal_skills_and_tools/blob/main/skills/immo/le-pecq-land/SKILL.md)
 
 Întrebare: *ce întrebăm vânzătorul despre lotul de ~400 m², „zone UDb, 180 m² utiles sur 3 niveaux (RDC semi-enterré + rez-de-jardin + combles mansardées), 2 stationnements, libre de constructeur, architecture et emplacement définis avec l'ABF et l'urbanisme”?*
 
@@ -198,6 +198,7 @@ Căsuța de mail verificată pe 27-dec: **un singur email de la vânzător (20-o
 4. **Arborele din decupaj** e la ~1,5 m de pereți (nu 0,75 m); aleea de intrare trece chiar pe lângă trunchi. Fotografiile PA1 arată pe front arbori mari, și foioase, nu doar „conifere” cum spune notice-ul: umbră pe est, fațada principală, și rădăcini în argilă.
 
 **Depunerea PA-ului rămâne inferență**: „pièce complémentaire” o sugerează puternic, dar nicio piesă nu are număr de dosar, ștampilă sau recepisă, iar emailul nu spune nimic despre stadiu, ABF sau preț.
+
 
 ## 2. Ce întrebăm (cui, de ce)
 
